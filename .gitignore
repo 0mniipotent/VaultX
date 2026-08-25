@@ -1,0 +1,17 @@
+# Cairo / Scarb
+target/
+.snfoundry_cache/
+
+# Node
+node_modules/
+.next/
+dist/
+coverage/
+
+# Env & secrets
+.env
+.env.*
+*.recovery
+
+# OS / editor
+.DS_Store
