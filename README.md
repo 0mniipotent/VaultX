@@ -1,8 +1,8 @@
-# Recovery Vault
+# VaultX
 
 Private inactivity-based crypto recovery on Starknet, built with [STRK20](https://strk20.starknet.io).
 
-Recovery Vault lets users park assets in a self-custodied vault and privately designate a successor. While the owner stays active (heartbeats), they keep full control. If they stop checking in for a chosen period, the successor can initiate recovery and — after a challenge window — claim the assets directly into a private STRK20 balance.
+VaultX lets users park assets in a self-custodied vault and privately designate a successor. While the owner stays active (heartbeats), they keep full control. If they stop checking in for a chosen period, the successor can initiate recovery and — after a challenge window — claim the assets directly into a private STRK20 balance.
 
 > An **inactivity-triggered asset succession protocol**. Not a will, not death detection, not social recovery.
 
