@@ -15,3 +15,20 @@ coverage/
 
 # OS / editor
 .DS_Store
+
+.impeccable 
+.opencode
+.gemini
+.cursor
+.agent
+
+
+DESIGN.md
+
+next-env.d.ts
+
+genesis_recovery_kit.json
+
+PRODUCT.md
+
+scripts/

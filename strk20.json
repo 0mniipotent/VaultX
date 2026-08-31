@@ -1,0 +1,21 @@
+{
+  "name": "VaultX",
+  "tagline": "Private Inactivity Succession Protocol on Starknet",
+  "description": "VaultX provides autonomous, non-custodial crypto inheritance and emergency recovery on Starknet. Built on STRK20 and off-chain Poseidon commitments, it guarantees zero on-chain linkability between owners and beneficiaries until inactivity triggers succession.",
+  "contracts": {
+    "sepolia": {
+      "VaultX": "0x544aa7af47e136ef4efe246010ad74b690201d4bcf09fcca3fd00fa8ccb985c",
+      "STRK": "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d"
+    },
+    "mainnet": {
+      "VaultX": "",
+      "STRK": "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d"
+    }
+  },
+  "strk20": {
+    "token": "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d",
+    "network": "sepolia"
+  },
+  "demoUrl": "http://localhost:3000",
+  "payoutAddress": "0x04882e30d72910A30699B4913B61Bb756754f7193CA0dD01d32cf73957160542"
+}
