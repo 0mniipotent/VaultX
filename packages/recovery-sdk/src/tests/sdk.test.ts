@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { generateStarkKeyPair } from '../keys.js';
+import { generateStarkKeyPair } from '../keys';
 import { 
   computeBeneficiaryCommitment, 
   generateBeneficiarySalt 
-} from '../commitments.js';
+} from '../commitments';
 import { 
   hashHeartbeatMessage, 
   hashRecoverMessage, 
@@ -13,9 +13,9 @@ import {
   verifyStarkSignature,
   isValidStarknetAddress,
   formatStarknetAddress
-} from '../messages.js';
+} from '../messages';
 
-import { generateRecoveryKit, decodeRecoveryKit } from '../kit.js';
+import { generateRecoveryKit, decodeRecoveryKit } from '../kit';
 import { ec } from 'starknet';
 
 

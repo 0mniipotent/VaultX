@@ -1,5 +1,5 @@
-import { computeBeneficiaryCommitment, generateBeneficiarySalt } from './commitments.js';
-import { generateStarkKeyPair, KeyPair } from './keys.js';
+import { computeBeneficiaryCommitment, generateBeneficiarySalt } from './commitments';
+import { generateStarkKeyPair, KeyPair } from './keys';
 
 export interface RecoveryKitPayload {
   vaultId: string;
